@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contact | CrispVerse Snacks</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact CrispVerse Snacks for retail, distribution and general queries." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="contact">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-logo">CV</div>
+        <div class="brand-text">
+          <span class="brand-name">CrispVerse Snacks</span>
+          <span class="brand-tag">Chips · Puffs · Cheese Balls</span>
+        </div>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav">
+        <a href="index.html" class="">Home</a>
+        <a href="products.html" class="">Products</a>
+        <a href="flavours.html" class="">Flavours</a>
+        <a href="combos.html" class="">Combos</a>
+        <a href="stores.html" class="">Stores</a>
+        <a href="gallery.html" class="">Gallery</a>
+        <a href="kids.html" class="">Kids Zone</a>
+        <a href="faq.html" class="">FAQ</a>
+        <a href="contact.html" class="active">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="section">
+      <div class="container contact-grid">
+        <div>
+          <h1>Contact us</h1>
+          <p class="contact-lead">
+            Whether you’re a retailer, distributor, office admin or superfan, drop a note and imagine this going to your real inbox.
+          </p>
+          <div class="contact-card">
+            <h3>Brand HQ</h3>
+            <p>
+              CrispVerse Snacks<br />
+              Crunch Park, 3rd Floor<br />
+              FoodTech Avenue, Bengaluru – 560020
+            </p>
+            <p>
+              Phone: +91-90000-12345<br />
+              Email: hello@crispverse.com
+            </p>
+            <p class="small">
+              This demo does not actually send email – you’ll see a confirmation alert instead.
+            </p>
+          </div>
+        </div>
+        <div>
+          <form class="form" id="contactForm">
+            <div class="form-row">
+              <label for="name">Full name *</label>
+              <input type="text" id="name" required />
+            </div>
+            <div class="form-row">
+              <label for="email">Email *</label>
+              <input type="email" id="email" required />
+            </div>
+            <div class="form-row">
+              <label for="role">You are a *</label>
+              <select id="role" required>
+                <option value="">Select</option>
+                <option>Consumer / superfan</option>
+                <option>Retailer / kirana</option>
+                <option>Modern trade buyer</option>
+                <option>Office admin / HR</option>
+                <option>Distributor</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="city">City *</label>
+              <input type="text" id="city" required />
+            </div>
+            <div class="form-row">
+              <label for="message">Message *</label>
+              <textarea id="message" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Submit message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>CrispVerse Snacks</h4>
+        <p>Snack-time legends made with bold flavours and serious crunch.</p>
+      </div>
+      <div>
+        <h5>Head Office</h5>
+        <p>
+          Crunch Park, 3rd Floor<br />
+          FoodTech Avenue, Bengaluru – 560020
+        </p>
+      </div>
+      <div>
+        <h5>Contact</h5>
+        <p>
+          +91-90000-12345<br />
+          hello@crispverse.com
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> CrispVerse Snacks. All rights reserved.</p>
+    </div>
+  </footer>
+  <div id="chatbot-root"></div>
+  <script src="js/main.js"></script>
+</body>
+</html>
